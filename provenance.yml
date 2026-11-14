@@ -8,8 +8,17 @@ artifacts:
   authentication/ge-vernova-authentication.yml:
     method: searched
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/ge-vernova-changelog.yml:
     method: searched
+    evidence: declared in the artifact
+  compliance/ge-vernova-compliance.yml:
+    method: harvested
     evidence: declared in the artifact
   conformance/ge-vernova-conformance.yml:
     method: searched
@@ -17,8 +26,14 @@ artifacts:
   conventions/ge-vernova-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/ge-vernova-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/ge-vernova-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/ge-vernova-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/ge-vernova-error-codes.yml:
     method: searched
@@ -33,6 +48,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   hosts/ge-vernova-hosts.yml:
@@ -68,7 +86,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -134,6 +152,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/ge-vernova-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -148,6 +169,9 @@ artifacts:
     evidence: no authorship recorded
   plans/ge-vernova-plans-pricing.yml:
     method: searched
+    evidence: declared in the artifact
+  privacy/ge-vernova-privacy-policy.yml:
+    method: harvested
     evidence: declared in the artifact
   rate-limits/ge-vernova-rate-limits.yml:
     method: searched
@@ -169,6 +193,9 @@ artifacts:
     evidence: no authorship recorded
   security/ge-vernova-vulnerability-disclosure.yml:
     method: searched
+    evidence: declared in the artifact
+  terms/ge-vernova-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vendors/ge-vernova-vendors.yml:
     method: unknown
